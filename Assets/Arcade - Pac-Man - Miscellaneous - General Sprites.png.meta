@@ -1,0 +1,3181 @@
+fileFormatVersion: 2
+guid: 811d35b6b0f424a4597ccf12f40446a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7752837607776631102
+    second: Arcade - Pac-Man - Miscellaneous - General Sprites_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c64f23a543686490800000000000000
+      internalID: -7752837607776631102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 651f5b36ce8376d40af16fff8293fb53
+      internalID: 424424842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10e858ea8771283468c755c151b70098
+      internalID: -1248393058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb1a5117d34c2c549a6e3ce60ac0c69b
+      internalID: -1392944418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4710a062d49448345a80b7d1e9800d25
+      internalID: -415568018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdee1169e69d63644aeb380aba0b02fb
+      internalID: 849243826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 155af8bec56bcf644a73b90deecf60c4
+      internalID: 1303880123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75513beb8e49b91429431636cf2c8dd2
+      internalID: -1721784371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 952209c21457e2d478f784b1f5d3f2b3
+      internalID: -1609564024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0f49f0147d17048895acbbf610fedb
+      internalID: 1511045351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f8c2c2fe296a554d9f626a6f70b9e54
+      internalID: 1596680608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5637742b20b2bd4092625b2b4135960
+      internalID: 1744082830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8daaeab781340a41becd584a8d0eab7
+      internalID: 1751600651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d16df869928fd74d8b13bb453f4fd5f
+      internalID: 2049632427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7afaa4006a6d7694cab8dd9cea40894f
+      internalID: -138041409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cd4537eaa198d8448c037ab7e419de1
+      internalID: 732554615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6442190d405aa8c4a9468492d178743e
+      internalID: -271751771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb3e48fa67ab80345b77497a7c760d56
+      internalID: -439731961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 200
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d377d16f64aa4d84382c63f169265fc2
+      internalID: 1881371782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2392386a6b41c9e47978473df40b39f7
+      internalID: -1958925296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1156d71e2babf84b82011d680d5671a
+      internalID: 1105405331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7e76b2956f6ac9408473f59c59df5f2
+      internalID: 1603043034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a640a0aaa6b554580d62d9c876927e
+      internalID: 1648006393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1123bdca45b9ec74dba4b2dda646edbb
+      internalID: -258468414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_24
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb3a159f82e6c60458f4f42072fd0fdb
+      internalID: -557371728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_25
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a36f393923c03be4993d61ab7f91935e
+      internalID: 108425458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_26
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd1e710cfdfac79448dc5982ec9f4772
+      internalID: 721305334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_27
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3357668b9893ba443973a16078a766c8
+      internalID: -1457141098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_28
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49fd1916a74ea4a4f922ae73c014beb0
+      internalID: -459266135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_29
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecd81483388637f43a022226b04a1464
+      internalID: -259409375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_30
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abc1eefdd49332e469ffad05b0103a59
+      internalID: 1354285930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_31
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d90f5d534dd140438d8b1bdd5e622e1
+      internalID: 408859813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_32
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e04df695e809aab42b15914bc5726ee3
+      internalID: -1498705602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_33
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ead3ef0e15aec584593ae22fa74cfe16
+      internalID: 1984442636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_34
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc74e132b28e5ef4389c66288dd1d16f
+      internalID: -1552373901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_35
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f5c97672bff5645beaf87481124afd
+      internalID: -240139783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_36
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b6e49a654ea224481c0c920f7b348c
+      internalID: -796817745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_37
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 167
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e599a2ceffa36b442b64a174318b8480
+      internalID: 169512824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_38
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c767c620eaa6994b9e586916575de31
+      internalID: -1457793851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_39
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f223adacc51be474e903905df47d0384
+      internalID: 1995261958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_40
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97067f671eacebd40b144e259b1763d7
+      internalID: 972634957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_41
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a4b04e5e59d284dab3f4e5f5624a7b
+      internalID: 812302528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_42
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d9d5d34148b4c241aa86792b0fef6d4
+      internalID: -302871464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_43
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6ccd6ce5c378674cb8c14e010af681b
+      internalID: -1227788053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_44
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e6a1b40a9c2f104db04194f9e906fb7
+      internalID: -1060145214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_45
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff476506c22a40044bfabaf8e32462d7
+      internalID: -1652236539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_46
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bf36936076ffea4199cc14211869d91
+      internalID: -519959232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_47
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b48f57032bada4f4d97cd16250497728
+      internalID: -316323599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_48
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39f7ee00009869349b525c2c429a74c6
+      internalID: -752896466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_49
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cedc0fea812ff154998bd811ca1b7d98
+      internalID: 739871877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_50
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abb0a97ae2420d24181688367d9761eb
+      internalID: 1916168222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_51
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7406c71862d2bae46804e0b97685c321
+      internalID: 65882484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_52
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c604e1c680db74399fc4adad768bee
+      internalID: 1682599158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_53
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88dd5301b734e3f4ba7da9b5ae62c64a
+      internalID: 1804901446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_54
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb115d6fb542344dbdae17675d5ea1c
+      internalID: 1649705224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_55
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef8fd62111d9bf446a4a6b5755ec322d
+      internalID: 1001693468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_56
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 134
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd114912dc3efe44e91a1955c423a226
+      internalID: -1675530136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_57
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ffc91790ff069d418b12b0e7c8c8d9d
+      internalID: -1340471540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_58
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47f27d0976a04d7439a2c12097c0e6b3
+      internalID: 436509789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_59
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c05ab94fd4986d345a7b498c5ac40a89
+      internalID: 722872061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_60
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a0ca759d3a84349994f9eba47b00ba
+      internalID: -1495710534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_61
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4fde06caf1a3004e91d5005c52772af
+      internalID: 160399807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_62
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e81c4cc9390f64c4e8468ad318d148a7
+      internalID: -1589440094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_63
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34506ba923d6403409e639655ce16a0e
+      internalID: -139619704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_64
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5a8fe3a4bf7c447903169ade989680
+      internalID: 1383062382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_65
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4ae157fa7fccb74bbc2b4d8989f87e9
+      internalID: 480657295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_66
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 354284668164a4f4aa2af52194998e44
+      internalID: 1620299772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_67
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92787156833fea745bb74462c72db024
+      internalID: 1592691376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_68
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1399e63cb5b3892439d7a1db918e4dd5
+      internalID: -1986324160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_69
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0021e08c441c98d45b877aff1c2f8a24
+      internalID: -2052392564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_70
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e927e210cebc89b49a4bd71d7f718af4
+      internalID: -1071828552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_71
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7abd449b687b1134ea559206414e630a
+      internalID: 1496997535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_72
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f63871ca733f144873f4e7a252f948
+      internalID: 1310219253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_73
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e70246a8b977c743aa8609a3fb8bc7a
+      internalID: 262511850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_74
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfa1e1b7e0bce6c4f84b7fe2bdec2943
+      internalID: 1766148303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_75
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 101
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90da4c89cd1804245ad2fd7e5449f678
+      internalID: -460050123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_76
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 780e16dcba110b340ad79dec815608d2
+      internalID: -743386808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_77
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25a4ebfb465807d42bfe317d2f85a562
+      internalID: -55326586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_78
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c7a9f3a44f6be44867a6c095e35771
+      internalID: 1842116808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_79
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a327f705a9b6654e8f39dfce0df74cf
+      internalID: -182409050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_80
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0c14222e4e1e5d40bdaba9a5f85b75f
+      internalID: -1243134711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_81
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da1eadc2c7a645446a2750494f6635a2
+      internalID: -69660705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_82
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9faa065af9b3cc44e9c5b1dd81cacbac
+      internalID: -1851900700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_83
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7c638dc0a89fbd4ab4d8a6a70b1083c
+      internalID: -1222083945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_84
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57ed7a14bc6e01049ab7802316466a35
+      internalID: -348902914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_85
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e57f7360bd90e842ad1f1e464be22e3
+      internalID: -1093576008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_86
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48d735cd712138f4b96db11149969e3e
+      internalID: 243434040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_87
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f861a1da581fe41b970e58d92d7075
+      internalID: -1575638768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_88
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c6b80106c85e17449186ed041e1478c
+      internalID: -1038093050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_89
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b678740fc2411e74298e53ecf80908a2
+      internalID: -263709314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_90
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 993bc079df0bcc84bab0484fc53fd850
+      internalID: -2065938037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_91
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb12ff16f72a1e4281696569a1ed240
+      internalID: 1105176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_92
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d721ea0761364e941916d8f79fcc5123
+      internalID: -720337261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_93
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58ca21a99deb4484880b29da589a5d23
+      internalID: 1792562421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_94
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 68
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d82acfde5932644b402f64f039fa73
+      internalID: 1707302672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_95
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e48b439c0f9406542b1551fd32d7d4ac
+      internalID: -910564113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_96
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b31ac441a7a36544b063db3f0540be5
+      internalID: 382756303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_97
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ac5b3fe1374ab448b14a2f6ea56d83
+      internalID: 432992158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_98
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c47139724ec683842a4c4cd6e99ec1c2
+      internalID: -180366676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_99
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1245a384c777b44abca064784a31ede
+      internalID: -862653463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_100
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22e40cb8131e0724cbd1128707c13b07
+      internalID: 1124880999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_101
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ca2cb1318ae3ce44b018ae67b22883c
+      internalID: -952460740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_102
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e021763186d874a958f66b5aab6b4c
+      internalID: 11183427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_103
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 878ab0785978fbf49bb7bf0d539b05d1
+      internalID: -296549915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_104
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d07e58ce98f88d4482f24146f01c7b0
+      internalID: -1712533717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_105
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d04eac216fd49248ab0b904a0671be9
+      internalID: -538227535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_106
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d9175b61213454c9b7f41eae75e88f
+      internalID: 2062870543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_107
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d01c90f26f491774cb16e8a6c2e272b9
+      internalID: -320834289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_108
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64791323cc74ace41a62d6aad053bc13
+      internalID: 1102651442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_109
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c59074638609e342bf3f1bae5bc070c
+      internalID: -1178102641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_110
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 592773362071ca54bb750936865ac607
+      internalID: 101698868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_111
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95373809ea3a2e04b8b684ef8fb22942
+      internalID: -445559380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_112
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f24255a795fdd1e4489e71a3233d4250
+      internalID: -677068724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_113
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 35
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 012ce653e7c983f4d91dd0205eb0b476
+      internalID: 1183462826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_114
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 439e8f0005979f54c91f1e8302762c9a
+      internalID: 1107889336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_115
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fae34b6e8a759e47981949ac8eec724
+      internalID: -381959925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_116
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ea8b9608d00244aa4e34dcc3b5c757
+      internalID: 1881752388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_117
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58fecd5e6a8f1e14a9a8d457eb8f7f7e
+      internalID: 629894675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_118
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 529c5ff799eb21b45b60a4201f7adb5e
+      internalID: 1022641208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_119
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2baaa2f1d8d49e840bb02bb8e4c8d02a
+      internalID: -126630111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_120
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a47fa13c7678ee34e9207edd9110067f
+      internalID: -1446618390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_121
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a799b41765bfdbf4ea712c871a4164f1
+      internalID: 793288659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_122
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 015c37e7faa935f489f517c6409d6c5b
+      internalID: -1234923285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_123
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03717600cf5e8214dae3fcbbbfe30710
+      internalID: -1609366650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_124
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc535ddca6c9d7942b3dc8cf8bb5afce
+      internalID: 1078141476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_125
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4637a47afe5e6674c81fcc644b3e4351
+      internalID: 799506723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_126
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2cb1ffb05451b04d8d4b8312a98b843
+      internalID: -35401660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_127
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3392967c2dae3b84f91f1e02ff7f24b5
+      internalID: -99566727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_128
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b660b9ca7e29d3045a7d7592fb1ffce5
+      internalID: 1051779670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_129
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a018a1996343e9949b845a2bda8518f9
+      internalID: -379287852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_130
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f581daa683198042b14ec271b12da00
+      internalID: 1095676583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_131
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d890055bfe457a478f18822190a84df
+      internalID: 152852533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Pac-Man - Miscellaneous - General Sprites_132
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 2
+        width: 33
+        height: 33
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 536903b1694ef2440b344f4f2536cd53
+      internalID: 811734557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 097c1fdbbaa579643a0033ffe99b053d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":33.0,"y":33.0},"gridSpriteOffset":{"x":24.0,"y":15.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":1.0,"y":1.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":3,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Arcade - Pac-Man - Miscellaneous - General Sprites_0: -7752837607776631102
+      Arcade - Pac-Man - Miscellaneous - General Sprites_1: 424424842
+      Arcade - Pac-Man - Miscellaneous - General Sprites_10: 1596680608
+      Arcade - Pac-Man - Miscellaneous - General Sprites_100: 1124880999
+      Arcade - Pac-Man - Miscellaneous - General Sprites_101: -952460740
+      Arcade - Pac-Man - Miscellaneous - General Sprites_102: 11183427
+      Arcade - Pac-Man - Miscellaneous - General Sprites_103: -296549915
+      Arcade - Pac-Man - Miscellaneous - General Sprites_104: -1712533717
+      Arcade - Pac-Man - Miscellaneous - General Sprites_105: -538227535
+      Arcade - Pac-Man - Miscellaneous - General Sprites_106: 2062870543
+      Arcade - Pac-Man - Miscellaneous - General Sprites_107: -320834289
+      Arcade - Pac-Man - Miscellaneous - General Sprites_108: 1102651442
+      Arcade - Pac-Man - Miscellaneous - General Sprites_109: -1178102641
+      Arcade - Pac-Man - Miscellaneous - General Sprites_11: 1744082830
+      Arcade - Pac-Man - Miscellaneous - General Sprites_110: 101698868
+      Arcade - Pac-Man - Miscellaneous - General Sprites_111: -445559380
+      Arcade - Pac-Man - Miscellaneous - General Sprites_112: -677068724
+      Arcade - Pac-Man - Miscellaneous - General Sprites_113: 1183462826
+      Arcade - Pac-Man - Miscellaneous - General Sprites_114: 1107889336
+      Arcade - Pac-Man - Miscellaneous - General Sprites_115: -381959925
+      Arcade - Pac-Man - Miscellaneous - General Sprites_116: 1881752388
+      Arcade - Pac-Man - Miscellaneous - General Sprites_117: 629894675
+      Arcade - Pac-Man - Miscellaneous - General Sprites_118: 1022641208
+      Arcade - Pac-Man - Miscellaneous - General Sprites_119: -126630111
+      Arcade - Pac-Man - Miscellaneous - General Sprites_12: 1751600651
+      Arcade - Pac-Man - Miscellaneous - General Sprites_120: -1446618390
+      Arcade - Pac-Man - Miscellaneous - General Sprites_121: 793288659
+      Arcade - Pac-Man - Miscellaneous - General Sprites_122: -1234923285
+      Arcade - Pac-Man - Miscellaneous - General Sprites_123: -1609366650
+      Arcade - Pac-Man - Miscellaneous - General Sprites_124: 1078141476
+      Arcade - Pac-Man - Miscellaneous - General Sprites_125: 799506723
+      Arcade - Pac-Man - Miscellaneous - General Sprites_126: -35401660
+      Arcade - Pac-Man - Miscellaneous - General Sprites_127: -99566727
+      Arcade - Pac-Man - Miscellaneous - General Sprites_128: 1051779670
+      Arcade - Pac-Man - Miscellaneous - General Sprites_129: -379287852
+      Arcade - Pac-Man - Miscellaneous - General Sprites_13: 2049632427
+      Arcade - Pac-Man - Miscellaneous - General Sprites_130: 1095676583
+      Arcade - Pac-Man - Miscellaneous - General Sprites_131: 152852533
+      Arcade - Pac-Man - Miscellaneous - General Sprites_132: 811734557
+      Arcade - Pac-Man - Miscellaneous - General Sprites_14: -138041409
+      Arcade - Pac-Man - Miscellaneous - General Sprites_15: 732554615
+      Arcade - Pac-Man - Miscellaneous - General Sprites_16: -271751771
+      Arcade - Pac-Man - Miscellaneous - General Sprites_17: -439731961
+      Arcade - Pac-Man - Miscellaneous - General Sprites_18: 1881371782
+      Arcade - Pac-Man - Miscellaneous - General Sprites_19: -1958925296
+      Arcade - Pac-Man - Miscellaneous - General Sprites_2: -1248393058
+      Arcade - Pac-Man - Miscellaneous - General Sprites_20: 1105405331
+      Arcade - Pac-Man - Miscellaneous - General Sprites_21: 1603043034
+      Arcade - Pac-Man - Miscellaneous - General Sprites_22: 1648006393
+      Arcade - Pac-Man - Miscellaneous - General Sprites_23: -258468414
+      Arcade - Pac-Man - Miscellaneous - General Sprites_24: -557371728
+      Arcade - Pac-Man - Miscellaneous - General Sprites_25: 108425458
+      Arcade - Pac-Man - Miscellaneous - General Sprites_26: 721305334
+      Arcade - Pac-Man - Miscellaneous - General Sprites_27: -1457141098
+      Arcade - Pac-Man - Miscellaneous - General Sprites_28: -459266135
+      Arcade - Pac-Man - Miscellaneous - General Sprites_29: -259409375
+      Arcade - Pac-Man - Miscellaneous - General Sprites_3: -1392944418
+      Arcade - Pac-Man - Miscellaneous - General Sprites_30: 1354285930
+      Arcade - Pac-Man - Miscellaneous - General Sprites_31: 408859813
+      Arcade - Pac-Man - Miscellaneous - General Sprites_32: -1498705602
+      Arcade - Pac-Man - Miscellaneous - General Sprites_33: 1984442636
+      Arcade - Pac-Man - Miscellaneous - General Sprites_34: -1552373901
+      Arcade - Pac-Man - Miscellaneous - General Sprites_35: -240139783
+      Arcade - Pac-Man - Miscellaneous - General Sprites_36: -796817745
+      Arcade - Pac-Man - Miscellaneous - General Sprites_37: 169512824
+      Arcade - Pac-Man - Miscellaneous - General Sprites_38: -1457793851
+      Arcade - Pac-Man - Miscellaneous - General Sprites_39: 1995261958
+      Arcade - Pac-Man - Miscellaneous - General Sprites_4: -415568018
+      Arcade - Pac-Man - Miscellaneous - General Sprites_40: 972634957
+      Arcade - Pac-Man - Miscellaneous - General Sprites_41: 812302528
+      Arcade - Pac-Man - Miscellaneous - General Sprites_42: -302871464
+      Arcade - Pac-Man - Miscellaneous - General Sprites_43: -1227788053
+      Arcade - Pac-Man - Miscellaneous - General Sprites_44: -1060145214
+      Arcade - Pac-Man - Miscellaneous - General Sprites_45: -1652236539
+      Arcade - Pac-Man - Miscellaneous - General Sprites_46: -519959232
+      Arcade - Pac-Man - Miscellaneous - General Sprites_47: -316323599
+      Arcade - Pac-Man - Miscellaneous - General Sprites_48: -752896466
+      Arcade - Pac-Man - Miscellaneous - General Sprites_49: 739871877
+      Arcade - Pac-Man - Miscellaneous - General Sprites_5: 849243826
+      Arcade - Pac-Man - Miscellaneous - General Sprites_50: 1916168222
+      Arcade - Pac-Man - Miscellaneous - General Sprites_51: 65882484
+      Arcade - Pac-Man - Miscellaneous - General Sprites_52: 1682599158
+      Arcade - Pac-Man - Miscellaneous - General Sprites_53: 1804901446
+      Arcade - Pac-Man - Miscellaneous - General Sprites_54: 1649705224
+      Arcade - Pac-Man - Miscellaneous - General Sprites_55: 1001693468
+      Arcade - Pac-Man - Miscellaneous - General Sprites_56: -1675530136
+      Arcade - Pac-Man - Miscellaneous - General Sprites_57: -1340471540
+      Arcade - Pac-Man - Miscellaneous - General Sprites_58: 436509789
+      Arcade - Pac-Man - Miscellaneous - General Sprites_59: 722872061
+      Arcade - Pac-Man - Miscellaneous - General Sprites_6: 1303880123
+      Arcade - Pac-Man - Miscellaneous - General Sprites_60: -1495710534
+      Arcade - Pac-Man - Miscellaneous - General Sprites_61: 160399807
+      Arcade - Pac-Man - Miscellaneous - General Sprites_62: -1589440094
+      Arcade - Pac-Man - Miscellaneous - General Sprites_63: -139619704
+      Arcade - Pac-Man - Miscellaneous - General Sprites_64: 1383062382
+      Arcade - Pac-Man - Miscellaneous - General Sprites_65: 480657295
+      Arcade - Pac-Man - Miscellaneous - General Sprites_66: 1620299772
+      Arcade - Pac-Man - Miscellaneous - General Sprites_67: 1592691376
+      Arcade - Pac-Man - Miscellaneous - General Sprites_68: -1986324160
+      Arcade - Pac-Man - Miscellaneous - General Sprites_69: -2052392564
+      Arcade - Pac-Man - Miscellaneous - General Sprites_7: -1721784371
+      Arcade - Pac-Man - Miscellaneous - General Sprites_70: -1071828552
+      Arcade - Pac-Man - Miscellaneous - General Sprites_71: 1496997535
+      Arcade - Pac-Man - Miscellaneous - General Sprites_72: 1310219253
+      Arcade - Pac-Man - Miscellaneous - General Sprites_73: 262511850
+      Arcade - Pac-Man - Miscellaneous - General Sprites_74: 1766148303
+      Arcade - Pac-Man - Miscellaneous - General Sprites_75: -460050123
+      Arcade - Pac-Man - Miscellaneous - General Sprites_76: -743386808
+      Arcade - Pac-Man - Miscellaneous - General Sprites_77: -55326586
+      Arcade - Pac-Man - Miscellaneous - General Sprites_78: 1842116808
+      Arcade - Pac-Man - Miscellaneous - General Sprites_79: -182409050
+      Arcade - Pac-Man - Miscellaneous - General Sprites_8: -1609564024
+      Arcade - Pac-Man - Miscellaneous - General Sprites_80: -1243134711
+      Arcade - Pac-Man - Miscellaneous - General Sprites_81: -69660705
+      Arcade - Pac-Man - Miscellaneous - General Sprites_82: -1851900700
+      Arcade - Pac-Man - Miscellaneous - General Sprites_83: -1222083945
+      Arcade - Pac-Man - Miscellaneous - General Sprites_84: -348902914
+      Arcade - Pac-Man - Miscellaneous - General Sprites_85: -1093576008
+      Arcade - Pac-Man - Miscellaneous - General Sprites_86: 243434040
+      Arcade - Pac-Man - Miscellaneous - General Sprites_87: -1575638768
+      Arcade - Pac-Man - Miscellaneous - General Sprites_88: -1038093050
+      Arcade - Pac-Man - Miscellaneous - General Sprites_89: -263709314
+      Arcade - Pac-Man - Miscellaneous - General Sprites_9: 1511045351
+      Arcade - Pac-Man - Miscellaneous - General Sprites_90: -2065938037
+      Arcade - Pac-Man - Miscellaneous - General Sprites_91: 1105176
+      Arcade - Pac-Man - Miscellaneous - General Sprites_92: -720337261
+      Arcade - Pac-Man - Miscellaneous - General Sprites_93: 1792562421
+      Arcade - Pac-Man - Miscellaneous - General Sprites_94: 1707302672
+      Arcade - Pac-Man - Miscellaneous - General Sprites_95: -910564113
+      Arcade - Pac-Man - Miscellaneous - General Sprites_96: 382756303
+      Arcade - Pac-Man - Miscellaneous - General Sprites_97: 432992158
+      Arcade - Pac-Man - Miscellaneous - General Sprites_98: -180366676
+      Arcade - Pac-Man - Miscellaneous - General Sprites_99: -862653463
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
